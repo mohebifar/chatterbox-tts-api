@@ -3,7 +3,6 @@ Endpoint alias management utilities
 """
 
 from typing import Dict, List, Any, Callable
-from functools import wraps
 
 
 # Centralized endpoint aliases configuration
@@ -13,6 +12,7 @@ ENDPOINT_ALIASES: Dict[str, List[str]] = {
     "/audio/speech/upload": ["/v1/audio/speech/upload", "/tts/upload"],
     "/audio/speech/stream": ["/v1/audio/speech/stream", "/tts/stream"],
     "/audio/speech/stream/upload": ["/v1/audio/speech/stream/upload", "/tts/stream/upload"],
+    "/audio/voice-change": ["/v1/audio/voice-change", "/voice-conversion"],
     "/voices": ["/v1/voices", "/voice-library", "/voice_library"],
     "/voices/default": ["/v1/voices/default", "/default-voice"],
     "/voices/{voice_name}": ["/v1/voices/{voice_name}"],
